@@ -19,7 +19,9 @@ export const SITE_CONFIG = {
     rawNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "919769767798",
     displayNumber: "+91 97697 67798",
   },
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://royalwingstravels.workers.dev",
+  siteUrl:
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    "https://royal-wings-tour-andtravels.amascar.workers.dev",
   logo: {
     src: "/images/royal-wings-logo.jpg",
     alt: "Royal Wings Tour and Travels official emblem — Flight Ticketing and Passport Visa Assistance, Dwarka Metro Pillar No. 815",
